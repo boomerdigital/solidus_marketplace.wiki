@@ -33,6 +33,7 @@ Our goal was to narrow down the scope to a few major functional areas and the fe
     * Start with Stripe for now at minimum
     * Anything else we need to integrate with for MVP?
   * Market maker can forward payments to suppliers individually or in bulk
+    * How do we want to allow suppliers to receive payments?
   * Market maker can set and retain a certain commission from each order or from each payment made to suppliers
   * Could extract this payment piece into its own gem down the road
 
