@@ -3,7 +3,7 @@ While trying to troubleshoot issues getting the gem to install properly, I creat
     #!/bin/bash                                                                                                                       
     bundle exec rake db:reset -q
                                                                                                                                                                                                                                         
-    bundle exec rails g spree:install --sample=false                                                                                  
+    bundle exec rails g spree:install --no-sample -f -q                                                                                  
     bundle exec rails g solidus:auth:install -q                                                                                       
     bundle exec rake railties:install:migrations -q                                                                                   
     bundle exec rake db:migrate -q
