@@ -7,8 +7,10 @@ Our goal was to narrow down the scope to a few major functional areas and the fe
 
 ## Suppliers
 * General Functionality Needed
-  * Can have one or more suppliers on the marketplace
-  * Can have multiple users per supplier with different roles
+  * ~~Can have one or more suppliers on the marketplace~~
+  * ~~Can have multiple users per supplier~~
+  * ~~Supplier users can optionally have admin role~~
+  * Supplier users can have other roles
   * Suppliers can sell physical, shipped products (typical online store) or services (e.g. nannies, homework help)
   * Market maker can add products and associate them with a supplier
 * Supplier Dashboard
